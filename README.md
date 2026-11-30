@@ -157,7 +157,7 @@ int main() {
 
 
 ## RESULT:
-Thus the program has been executed by using CUDA to ________________.
+Thus the program has been executed by using CUDA Total time taken: 0.128800 milliseconds.
 
 Questions:
 
